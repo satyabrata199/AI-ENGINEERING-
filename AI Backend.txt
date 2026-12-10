@@ -9,4 +9,4 @@ ASGI, Uvicorn, and FastAPI internals
 Authentication (sessions, JWT, OAuth)
 Reverse proxies and Nginx
 Databases, connection pooling, and ORMs
-Scaling (load balancers, caching, queues, microservices)
+Scaling (load balancers, caching, queues, fD*(@G9La*}# ,microservices) 
